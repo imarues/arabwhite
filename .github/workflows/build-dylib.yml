@@ -2,18 +2,6 @@ name: Build LanguageWhitegram Dylib
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - main
-      - master
-    paths:
-      - "Sources/**"
-      - "Resources/**"
-      - "data/**"
-      - "tools/**"
-      - "build.sh"
-      - "Makefile"
-      - ".github/workflows/build-dylib.yml"
 
 permissions:
   contents: read
